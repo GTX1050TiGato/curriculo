@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>curriculo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body
+    class="bg-gray-100 text-gray-800 font-sans dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300">
+    <div class="container mx-auto py-8 px-4">
+      <div class="flex justify-between mb-4 no-print">
+        <button
+          id="themeToggle"
+          class="theme-toggle bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg flex items-center">
+          <i class="fas fa-moon mr-2"></i> Tema Escuro
+        </button>
+        <button
+          onclick="window.print()"
+          class="print-button bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg flex items-center">
+          <i class="fas fa-print mr-2"></i> Imprimir
+        </button>
+      </div>
+
+      <div
+        class="resume-container bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden max-w-4xl mx-auto">
+        <!-- Header Section -->
+        <div class="bg-gradient-to-r from-blue-500 to-blue-600 p-6 text-white">
+          <div
+            class="flex flex-col md:flex-row justify-between items-start md:items-center">
+            <div>
+              <h1 class="text-3xl font-bold">Lucas Guilherme Santana Begot</h1>
+              <h1 class="text-2xl font-bold">Programador full-stack</h1>
+              <p class="text-blue-100">Brasileiro, Paraense, 21 anos</p>
+            </div>
+            <div class="mt-4 md:mt-0">
+              <div class="flex items-center mb-2">
+                <i class="fas fa-phone-alt mr-2"></i>
+                <a href="https://wa.me/9192801361" target="_blank"
+                  >91 9280-1361</a
+                >
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-envelope mr-2"></i>
+                <span>lucasbegot123@gmail.com</span>
+              </div>
+            </div>
+          </div>
+          <div class="mt-6">
+            <h2
+              class="text-xl font-semibold border-b border-blue-300 pb-1 inline-block">
+              Objetivo
+            </h2>
+            <p class="mt-2 text-blue-100">
+              sou um entusiasta em tecnologia e programação que sempre sonhou em
+              trabalhar com desenvolvimento de software. Estou em busca de uma
+              oportunidade para aplicar meus conhecimentos e crescer
+              profissionalmente na área de tecnologia.
+            </p>
+          </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Left Column -->
+          <div class="md:col-span-2 space-y-6">
+            <!-- Education -->
+            <div>
+              <h2
+                class="text-xl font-semibold text-blue-600 dark:text-blue-400 flex items-center">
+                <i class="fas fa-graduation-cap mr-2"></i> Formação Acadêmica
+              </h2>
+              <div class="mt-4 space-y-4 relative pl-6">
+                <div class="timeline-item relative">
+                  <div
+                    class="absolute left-0 top-0 w-4 h-4 rounded-full bg-blue-500 border-4 border-blue-100 dark:border-blue-800"></div>
+                  <div class="ml-6">
+                    <h3 class="font-semibold text-lg text-blue-700 dark:text-blue-300 flex items-center gap-2">
+                      <i class="fas fa-school"></i>
+                      Ensino Médio (Completo)
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 italic">
+                      Colégio Sucesso &ndash; 2021
+                    </p>
+                  </div>
+                </div>
+                <div class="timeline-item relative">
+                  <div
+                    class="absolute left-0 top-0 w-4 h-4 rounded-full bg-blue-500 border-4 border-blue-100 dark:border-blue-800"></div>
+                  <div class="ml-6">
+                    <h3
+                      class="font-semibold text-lg text-blue-700 dark:text-blue-300 flex items-center gap-2">
+                      <i class="fas fa-laptop-code"></i>
+                      Ciência da Computação
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 italic">
+                      Universidade Estácio de Sá &ndash; 2022 &mdash; atual
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            
+            
+
+
+            <div>
+              <h2
+                class="text-xl font-semibold text-blue-600 dark:text-blue-400 flex items-center">
+                <i class="fas fa-code mr-2"></i> Tecnologias e Habilidades
+              </h2>
+              <div
+                class="mt-4 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+
+                <!-- Node.js -->
+                <div
+                  class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                  <img
+                    src="https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg"
+                    alt="Node.js"
+                    class="w-12 h-12 mb-2" />
+                  <h3 class="font-medium">Back-end</h3>
+                  <p class="text-gray-600 dark:text-gray-300 text-sm">
+                    Node.js
+                  </p>
+                </div>
+
+                <!-- React -->
+                <div
+                  class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                  <img
+                    src="https://cdn.worldvectorlogo.com/logos/react-2.svg"
+                    alt="React"
+                    class="w-12 h-12 mb-2" />
+                  <h3 class="font-medium">Front-end</h3>
+                  <p class="text-gray-600 dark:text-gray-300 text-sm">
+                    React
+                  </p>
+                </div>
+
+                <!-- Adobe Premiere -->
+                <div
+                  class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                  <img
+                    src="https://files.softicons.com/download/system-icons/android-friends-icons-by-rich-d/png/512/Android.png"
+                    alt="Android"
+                    class="w-12 h-12 mb-2" />
+                  <h3 class="font-medium">Desenvolvimento Mobile</h3>
+                  <p class="text-gray-600 dark:text-gray-300 text-sm">
+                    Android e ios
+                  </p>
+                </div>
+                <!-- Desenvolvimento Web -->
+                <div
+                  class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                  <img
+                    src="https://cdn.worldvectorlogo.com/logos/html-1.svg"
+                    alt="Desenvolvimento Web"
+                    class="w-12 h-12 mb-2" />
+                  <h3 class="font-medium">Desenvolvimento Web</h3>
+                  <p class="text-gray-600 dark:text-gray-300 text-sm">
+                    HTML, CSS, JavaScript
+                  </p>
+                </div>
+
+                <!-- Tailwind CSS -->
+                <div
+                  class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg"
+                    alt="Tailwind CSS"
+                    class="w-12 h-12 mb-2" />
+                  <h3 class="font-medium">Tailwind CSS</h3>
+                  <p class="text-gray-600 dark:text-gray-300 text-sm">
+                    Utilitário CSS moderno
+                  </p>
+                </div>
+                <!-- Bootstrap -->
+                <div
+                  class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                  <img
+                    src="https://cdn.worldvectorlogo.com/logos/bootstrap-5-1.svg"
+                    alt="Bootstrap"
+                    class="w-12 h-12 mb-2" />
+                  <h3 class="font-medium">Bootstrap</h3>
+                  <p class="text-gray-600 dark:text-gray-300 text-sm">
+                    Framework CSS popular
+                  </p>
+                </div>
+
+                <!-- Gerenciamento de Servidores -->
+                <div
+                  class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                  <i
+                    class="fas fa-server text-green-500 text-3xl mb-2"></i>
+                  <h3 class="font-medium">Gerenciamento de Servidores</h3>
+                  <p class="text-gray-600 dark:text-gray-300 text-sm">
+                    AWS, VPS, hospedagem cloud
+                  </p>
+                </div>
+
+                
+                <div
+                  class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                  <i class="fas fa-plug text-indigo-500 text-3xl mb-2"></i>
+                  <h3 class="font-medium">API</h3>
+                  <p class="text-gray-600 dark:text-gray-300 text-sm">
+                    integração e desenvolvimento
+                  </p>
+                </div>
+
+                <div
+                  class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                  <i class="fas fa-database text-purple-500 text-3xl mb-2"></i>
+                  <h3 class="font-medium">Banco de Dados</h3>
+                  <p class="text-gray-600 dark:text-gray-300 text-sm">
+                    SQL, MySQL, SQLite
+                  </p>
+                </div>
+                                  
+                <div
+                  class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                  <i class="fab fa-whatsapp text-green-500 text-5xl mb-2"></i>
+                  <h3 class="font-medium">Bot de WhatsApp</h3>
+                  <p class="text-gray-600 dark:text-gray-300 text-sm">
+                    Integração, automação e atendimento via WhatsApp
+                  </p>
+                </div>
+
+                
+                <div
+                    class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                    <img
+                        src="https://cdn.worldvectorlogo.com/logos/javascript-1.svg"
+                        alt="Linguagens de Programação"
+                        class="w-12 h-12 mb-2" />
+                    <h3 class="font-medium">Programação</h3>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm">
+                        JavaScript, Python, Java, C, C#, PHP, e outras
+                    </p>
+                </div>
+
+      
+
+                <!-- Inglês -->
+                <div
+                  class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg flex flex-col items-center text-center">
+                  <i class="fas fa-language text-blue-400 text-3xl mb-2"></i>
+                  <h3 class="font-medium">Inglês</h3>
+                  <p class="text-gray-600 dark:text-gray-300 text-sm">
+                    Intermediário
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="space-y-6">
+            <!-- Skills -->
+            <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg">
+              <h2
+                class="text-xl font-semibold text-blue-600 dark:text-blue-400 flex items-center mb-4">
+                Contato-rapido
+              </h2>
+              <div class="space-y-3">
+                <div
+                  class="flex-column bg-blue-500 dark:bg-blue-500 rounded-xl shadow-lg overflow-hidden w-full">
+                  <div class="contatos-links flex flex-col gap-4">
+                    <a
+                      href="https://wa.me/9192801361"
+                      target="_blank"
+                      class="contato-link telefone flex items-center justify-center py-3 px-6 rounded-full text-white font-medium transition-all hover:shadow-lg hover:-translate-y-1">
+                      <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a
+                      href="https://linkedin.com/in/seuperfil"
+                      target="_blank"
+                      class="contato-link telefone flex items-center justify-center py-3 px-6 rounded-full text-white font-medium transition-all hover:shadow-lg hover:-translate-y-1">
+                      <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-gray-50 dark:bg-gray-700 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+              <h2
+                class="text-xl font-semibold text-blue-600 dark:text-blue-400 flex items-center mb-4 border-b border-gray-200 dark:border-gray-600 pb-2">
+                <i class="fas fa-chalkboard-teacher mr-2"></i> Projetos
+                Relevantes
+              </h2>
+              <div class="space-y-4">
+                <div
+                  class="project-item group text-xl font-semibold text-blue-600 dark:text-blue-400 flex items-center mb-4 border-b border-gray-200 dark:border-gray-600 pb-2">
+                  <a
+                    href="https://github.com/GTX1050TiGato/Android-RTU?tab=readme-ov-file#readme"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex items-center text-gray-800 dark:text-gray-200 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-200">
+                    <i
+                      class="fas fa-mobile-alt mr-3 text-blue-500 dark:text-blue-400 group-hover:scale-110 transition-transform"></i>
+
+                    <div>
+                      <h3 class="font-medium">RTU Android App</h3>
+                      <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">
+                        Aplicativo móvel desenvolvido para gerenciar e monitorar
+                        super lotação em ambientes
+                      </p>
+                    </div>
+                    <i
+                      class="fas fa-external-link-alt ml-2 text-xs opacity-70"></i>
+                  </a>
+                </div>
+              </div>
+              <div
+                class="space-y-4 text-xl font-semibold text-blue-600 dark:text-blue-400 flex items-center mb-4 dark:border-gray-600 pb-2">
+                <div class="project-item group">
+                  <a
+                    href="https://atende-facil-green.vercel.app/sobre.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex items-center text-gray-800 dark:text-gray-200 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-200">
+                    <i
+                      class="fa fa-desktop mr-3 text-blue-500 dark:text-blue-400 group-hover:scale-110 transition-transform"></i>
+
+                    <div>
+                      <h3 class="font-medium">Gerenciamento de cliente</h3>
+                      <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">
+                        Programa web integrado a um bot de whatsapp, com
+                        diversas funções para lojas
+                      </p>
+                    </div>
+                    <i
+                      class="fas fa-external-link-alt ml-2 text-xs opacity-70"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Address -->
+            <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg">
+              <h2
+                class="text-xl font-semibold text-blue-600 dark:text-blue-400 flex items-center mb-4">
+                <i class="fas fa-map-marker-alt mr-2"></i> Endereço
+              </h2>
+              <address class="not-italic text-gray-700 dark:text-gray-300 leading-relaxed">
+                Belém - PA, Brasil<br>
+                Lomas Valentina, 776<br>
+                Condomínio Vila Terezinha, Casa 72
+              </address>
+            
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <div
+          class="bg-gray-100 dark:bg-gray-700 p-4 text-center text-gray-600 dark:text-gray-300 text-sm">
+          <p>Atualizado em agosto de 2025</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
